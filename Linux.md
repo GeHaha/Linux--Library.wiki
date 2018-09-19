@@ -14,8 +14,18 @@
 ###### 输入
 > conda list
 ###### 会显示一大堆可用的packages，说明我们的安装是没问题的
-
-
+## ubuntu16.04安装visual-studio-code
+* 先安装一般的umake
+> sudo add-apt-repository ppa:ubuntu-desktop/ubuntu-make
+> sudo apt-get update
+> sudo apt-get install ubuntu-make
+##### 但是执行
+> umake web visual-studio-code
+就会报错
+###### usage：umake web[-h]{firefox-dev,phantomjs}...umake web:error:argument framework:invalid choice:'visual-studio-code'(choose from 'firefox-dev','phantomjs')
+这是因为visual-studio-code不在web选项里。应该在ide中。故正确应该如下
+> sudo umake ide visual-studio-code
+###### 国内有时候网比较差可能会出现连接不上的情况，可以多试几次也可以挂VPN下。
 
 
 
