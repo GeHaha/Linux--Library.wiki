@@ -27,7 +27,12 @@
 > sudo umake ide visual-studio-code
 ###### 国内有时候网比较差可能会出现连接不上的情况，可以多试几次也可以挂VPN下。
 
-
+## linux下安装qt
+[安装教程](https://www.cnblogs.com/findumars/p/6283448.html)
+###### 本机安装的是方法3
+> 1. sudo apt-get install build-essential。
+> 2. sudo apt-get install qt4-dev-tools qt4-doc qt4-qtconfig qt4-demos qt4-designer qtcreator  
+###### 这样安装能一次性完成，但不是最新版本。
 
 
 
